@@ -1,0 +1,162 @@
+/* App.css - Dark Black + Red/Maroon Buttons */
+
+/* Reset some default styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #101014; /* darker black */
+  color: #e0e0e0;
+  line-height: 1.6;
+}
+
+/* Container for all pages */
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+  background: #18181c; /* even darker */
+  padding: 30px 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.55);
+  border: 1px solid #23262f;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+/* Form labels */
+form label {
+  display: block;
+  font-weight: 600;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  color: #b0b3b8;
+}
+
+/* Input and select fields */
+form input,
+form select {
+  width: 100%;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #23262f;
+  background: #18181c;
+  color: #e0e0e0;
+  font-size: 16px;
+  margin-bottom: 10px;
+  transition: 0.3s;
+}
+
+form input:focus,
+form select:focus {
+  outline: none;
+  border-color: #b71c1c;
+  box-shadow: 0 0 8px rgba(183, 28, 28, 0.3);
+}
+
+/* Team members section */
+h3 {
+  margin-top: 20px;
+  color: #c7c7c7;
+}
+
+.team-member {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.team-member input {
+  flex: 1;
+}
+
+/* Buttons - Red/Maroon Gradient */
+button {
+  cursor: pointer;
+  background: linear-gradient(90deg, #b71c1c 0%, #800000 100%);
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  margin-top: 10px;
+  transition: 0.3s;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(183, 28, 28, 0.15);
+}
+
+button:hover {
+  background: linear-gradient(90deg, #800000 0%, #b71c1c 100%);
+  color: #fff;
+}
+
+/* Add Member button - lighter red/maroon */
+button[type="button"] {
+  background: linear-gradient(90deg, #d7263d 0%, #a4133c 100%);
+  color: #fff;
+}
+
+button[type="button"]:hover {
+  background: linear-gradient(90deg, #a4133c 0%, #d7263d 100%);
+  color: #fff;
+}
+
+/* Success and failure messages (optional) */
+.success-message {
+  text-align: center;
+  color: #43e97b;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.failure-message {
+  text-align: center;
+  color: #ff6b6b;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .container {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .team-member {
+    flex-direction: column;
+  }
+}
+
+/* Additional styles for the team members section */
+.add-member-btn-container {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.add-member-btn-container button {
+  background: linear-gradient(90deg, #666464 0%, #575556 100%);
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  font-size: 18px;
+
+  width: 40px;
+  height: 40px;
+  line-height: 0;
+  transition: 0.3s;
+}
+
+.add-member-btn-container button:hover {
+  background: linear-gradient(90deg, #333132 0%, #414040 100%);
+  color: #fff;
+}
